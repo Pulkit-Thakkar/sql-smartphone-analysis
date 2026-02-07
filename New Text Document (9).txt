@@ -1,0 +1,176 @@
+SELECT model,price FROM campusx.smartphones
+WHERE brand_name ='samsung'
+ORDER BY price DESC;
+SELECT * FROM campusx.smartphones
+WHERE brand_name ='samsung';
+SELECT * FROM campusx.smartphones;
+SELECT distinct(brand_name) AS 'all brand' FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT  FROM campusx.smartphones;
+SELECT battery_capacity AS 'MAHH' FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT model,price,rating FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT * FROM pulkit.sejal;
+INSERT INTO pulkit.sejal(userid,user_name)
+VALUE (1,'khushi');
+INSERT INTO pulkit.sejal(userid,user_name)
+VALUE (1,khushi);
+SELECT * FROM pulkit.sejal;
+CREATE TABLE sejal(
+userid INTEGER ,
+user_name VARCHAR(255)
+);
+CREATE TABLE users(
+userid INTEGER ,
+user_name VARCHAR(255)
+);
+CREATE DATABASE pulkit;
+INSERT INTO campusx.khushi(userid,user_name)
+VALUES (1,pulkit);
+SELECT * FROM campusx.khushi;
+INSERT INTO campusx.khushi(userid,user_name)
+VALUES (1,pulkit);
+INSERT INTO campusx.khushi(userid,user_name)
+VALUES (1,PULKIT);
+SELECT * FROM campusx.khushi;
+SELECT * FROM campusx.smartphones;
+CREATE TABLE khushi(
+userid INTEGER,
+User_name VARCHAR(255)
+);
+SELECT * FROM campusx.users;
+update campusx.users
+SET email='pulkitthakkar215'
+where name ='pulkit';
+SELECT * FROM campusx.users;
+SELECT * FROM campusx.smartphones;
+UPDATE campusx.smartphones 
+SET processor_brand='dime'
+WHERE processor_brand='bionic';
+UPDATE campusx.smartphones 
+SET processor_brand='dime'
+WHERE processor_brand='bionic';
+update campusx.smartphones 
+set processor_brand='dime'
+where processor_brand='bionic';
+update campusx.smartphones 
+set processor_brand='dime'
+where processor_brand='bionic';
+update campusx.smartphones 
+set processor_brand='dime'
+where processor_brand='bionic';
+update campusx.smartphones 
+set processor_brand='dime'
+where processor_brand='bionic';
+SELECT * FROM campusx.smartphones 
+where processor_brand='dimensity';
+SELECT * FROM campusx.smartphones 
+where processor_brand='snapdragon';
+SELECT * FROM campusx.smartphones 
+where processor_brand='mediatek';
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+update campusx.smartphones
+set processor_brand ='blueberry'
+where processor_brand='dimensity';
+SELECT * FROM campusx.smartphones;
+UPDATE campusx.smartphones
+SET processor_brand='blueberry'
+where processor_brand='helio'smartphones;
+UPDATE campusx.smartphones
+SET processor_brand='blueberry'
+where processor_brand='helio'smartphones;
+UPDATE campusx.smartphones
+SET processor_brand='blueberry'
+where processor_brand='helio';
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones
+WHERE processor_brand='snapdragon';
+SELECT * FROM campusx.smartphones
+WHERE processor_brand='mediatek';
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones
+WHERE processor_brand IN ('snapdragon','bionic');
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones
+where brand_name='samsung' AND ram_capacity > 8;
+SELECT * FROM campusx.smartphones
+where brand_name='samsung' AND ram_capacity > 8;
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones
+WHERE price < 20000 AND rating > 81;
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones
+WHERE price BETWEEN 10000 AND 50000;
+SELECT * FROM campusx.smartphones
+WHERE  BETWEEN 10000 AND 50000;
+SELECT * FROM campusx.smartphones
+WHERE price > 50000;
+SELECT * FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones
+WHERE brand_name='samsung';
+SELECT * FROM campusx.smartphones;
+SELECT distinct brand_name,processor_brand FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT distinct(processor_brand) AS 'processors'
+ FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT distinct(brand_name) AS 'all brand' FROM campusx.smartphones;
+SELECT distinct(brand_name) FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT model, 'smartphone' AS 'TYPE' FROM campusx.smartphones;
+SELECT model 'smartphone' AS 'TYPE' FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT model,SQRT(resolution_width*resolution_width+ resolution_height*resolution_height)/screen_size AS 'PPI' FROM campusx.smartphones;
+SELECT model,SQRT(resolution_width*resolution_width+ resolution_height*resolution_height)/screen_size FROM campusx.smartphones;
+SELECT model,resolution_width*resolution_width+ resolution_height*resolution_height FROM campusx.smartphones;
+SELECT model,resolution_width*resolution_width FROM campusx.smartphones;
+SELECT * FROM campusx.smartphones;
+SELECT os AS 'operating_system',model,battery_capacity AS 'mAH' FROM campusx.smartphones WHERE 1;
+SELECT model,price,rating FROM campusx.smartphones WHERE 1;
+SELECT * FROM campusx.smartphones WHERE 1;
+SELECT * FROM campusx.smartphones;
+INSERT INTO campusx.users VALUES
+(NULL,'PUL','PUL@GMAIL.COM',12345),
+(NULL,'PUL','DJDK@GMAIL.COM',12395),
+(NULL,'HUR','UFJL@GMAIL.COM',129305);
+SELECT * FROM campusx.users;
+INSERT INTO campusx.users
+VALUES (NULL,'KHUSHI','KHUSHI@GMAIL.COM','1234567');
+SELECT * FROM campusx.users;
+INSERT INTO campusx.users(user_id,name,email,password)
+VALUES (NULL,'pulkit','pulkit@gmail.com','1234');
+INSERT INTO campusx.users(user_id,name,email,password)
+VALUES(NULL,pulkit,pulkit@gmail.com,1234);
+SELECT * FROM campusx.users;
+CREATE TABLE users(
+ user_id INTEGER PRIMARY KEY AUTO_INCREMENT,
+ name VARCHAR(255) NOT NULL,
+ email VARCHAR(255) NOT NULL UNIQUE,
+ password VARCHAR(255) NOT NULL
+ 
+);
+CREATE TABLE users(
+ user_id INTEGER PRIMARY KEY AUTO_INCREMENT,
+ name VARCHAR(255) NOT NULL,
+ email VARCHAR(255) NOT NULL UNIQUE,
+ password VARCHAR(255) NOT NULL
+ 
+);
+CREATE TABLE users(
+ user_id INTEGER PRIMARY KEY AUTO_INCREMENT,
+ name VARCHAR(255) NOT NULL,
+ email VARCHAR(255) NOT NULL UNIQUE,
+ password VARCHAR(255) NOT NULL
+ 
+);
+CREATE TABLE users(
+ user_id INTEGER PRIMARY KEY AUTO_INCREMENT,
+ name VARCHAR(255) NOT NULL,
+ email VARCHAR(255) NOT NULL UNIQUE,
+ password VARCHAR(255) NOT Null
+ 
+);
+CREATE DATABASE campusx;
